@@ -1,0 +1,306 @@
+{
+  "profile": {
+    "name": "Youssef Mohsen",
+    "title": "Software Engineer · Full-Stack Web Developer · AI Developer",
+    "bio": "I build modern websites, intelligent applications and digital products.",
+    "bio_ar": "Youssef Mohsen, software engineer, web developer and AI developer.",
+    "email": "YOUR_EMAIL@example.com",
+    "location": "United Arab Emirates"
+  },
+
+  "sections": {
+
+    "story": [
+      {
+        "title": "Youssef Mohsen Yehia: From Fitness Coaching to Software Engineering and AI Development",
+        "title_ar": "Youssef Mohsen Yehia: From Fitness Coaching to Software Engineering and AI Development",
+        "description_ar": "I am Youssef Mohsen Yehia, studying Computer Science and Engineering, and working in Full-Stack web development and AI model development. I started my professional journey at an early age; when I was 18 years old, I worked as a fitness trainer, focusing on coaching, nutrition and online training. Because of my excellence in this field, an article about me was published in Extra News in 2024 when I was 20 years old, then I was hosted in a TV interview on Al Hadath Al Youm channel. I value these experiences because they were an important part of my journey, and they taught me discipline and consistency. After that I traveled to Dubai and started anew, and enrolled in Computer Science and Engineering, and decided to focus on my technical path, so I stopped online training due to study commitments. I combined my previous experience in training and nutrition with programming and AI, and AI Coach was one of the first projects in which I combined these experiences together. I work on developing websites, e-commerce stores, apps, intelligent systems and games. Among my projects is Study AI, an app to help students and researchers, and AI Coach, an app that combines training, nutrition and AI. I also share programming education content on YouTube, and work on Nova Academy, an app for teaching programming, AI, cybersecurity and languages such as English, French, Spanish, Chinese and Arabic, in addition to business courses and course-completion certificates. My goal, God willing, is to establish a major software company that develops useful and innovative tech products and provides solutions for individuals and companies. I am Youssef Mohsen, formerly Captain Youssef Mohsen in sports training, and I continue my journey today as an engineer, web developer, AI developer and founder of the Study AI and AI Coach projects.",
+        "description": "I’m Youssef Mohsen Yehia, a Computer Science and Engineering student working in full-stack web development and AI model development. I started my professional journey at an early age. At 18, I worked as a fitness trainer, focusing on coaching, nutrition and online training. My work in this field led to an Extra News feature in 2024, when I was 20, followed by a television appearance on Al Hadath Al Youm. I value these experiences as important milestones that taught me discipline and consistency. I later moved to Dubai, started a new chapter, and enrolled in Computer Science and Engineering. As my studies became my priority, I stepped away from online fitness coaching and focused on technology. I combined my previous experience in fitness and nutrition with programming and artificial intelligence, and AI Coach became one of the first projects where I brought these fields together. Today, I work on websites, e-commerce stores, applications, intelligent systems and games. My projects include Study AI, an application designed to support students and researchers, and AI Coach, which combines fitness, nutrition and AI. I also publish programming-learning content on YouTube and work on Nova Academy, an educational app covering programming, AI, cybersecurity, languages including English, French, Spanish, Chinese and Arabic, as well as business courses and course-completion certificates. My ambition is to establish a major software company that builds useful, innovative digital products and technology solutions for people and businesses. I am Youssef Mohsen: formerly known as Captain Youssef Mohsen in fitness coaching, and today a software engineer, full-stack web developer, AI developer, and the founder of the Study AI and AI Coach projects.",
+        "image": "/images/news/youssef-engineering-student.webp"
+      }
+    ],
+
+    "services": [
+      {
+        "kind": "software",
+        "title": "Online stores",
+        "title_ar": "Creating online stores"
+      },
+      {
+        "kind": "software",
+        "title": "Company and personal pages, like this one",
+        "title_ar": "Creating pages for companies and personal pages like this one"
+      },
+      {
+        "kind": "software",
+        "title": "Mobile apps",
+        "title_ar": "Creating mobile apps"
+      },
+      {
+        "kind": "software",
+        "title": "Management systems for gyms, restaurants, cafés and similar businesses",
+        "title_ar": "Management and operation systems for gyms, restaurants, cafés and similar businesses"
+      },
+      {
+        "kind": "ai",
+        "title": "AI surveillance, industrial safety and attendance systems",
+        "title_ar": "AI security systems for surveillance, industrial safety and attendance"
+      },
+      {
+        "kind": "ai",
+        "title": "AI systems to run companies, factories, warehouses, staff and accounts together",
+        "title_ar": "AI systems to manage companies, factories, warehouses, staff and accounts together"
+      },
+      {
+        "kind": "ai",
+        "title": "AI management and control systems",
+        "title_ar": "AI management and control systems"
+      },
+      {
+        "kind": "steps",
+        "title": "Understanding your business",
+        "title_ar": "Understanding your business",
+        "description_ar": "We define your goal, customers and the tasks you want to manage.",
+        "description": "We define your goal, your customers and the tasks you want to manage."
+      },
+      {
+        "kind": "steps",
+        "title": "Design and development",
+        "title_ar": "Design and development",
+        "description_ar": "A mobile app with a clear interface and a dashboard to run your work.",
+        "description": "A mobile app with a clear interface and a dashboard to run your work."
+      },
+      {
+        "kind": "steps",
+        "title": "Store publishing",
+        "title_ar": "Store publishing",
+        "description_ar": "We prepare and submit the app to Google Play and App Store, and it goes live after store approval.",
+        "description": "We prepare and submit it to Google Play and the App Store; it goes live once the store approves it."
+      },
+      {
+        "kind": "steps",
+        "title": "Run your work from it",
+        "title_ar": "Run your work from it",
+        "description_ar": "Follow orders, customers and operations in one place.",
+        "description": "Follow orders, customers and operations in one place."
+      }
+    ],
+
+    "skills": [
+      { "title": "Artificial Intelligence" },
+      { "title": "Machine Learning" },
+      { "title": "Deep Learning" },
+      { "title": "NLP" },
+      { "title": "Computer Vision" },
+      { "title": "Python" },
+      { "title": "PHP" },
+      { "title": "JavaScript" },
+      { "title": "TypeScript" },
+      { "title": "FastAPI" },
+      { "title": "Next.js" },
+      { "title": "HTML & CSS" },
+      { "title": "PostgreSQL" },
+      { "title": "Docker" },
+      { "title": "Full-Stack Development" }
+    ],
+
+    "photos": [
+      { "image": "/images/profile/profile-1.jpg" },
+      { "image": "/images/profile/profile-2.png" },
+      { "image": "/images/profile/profile-3.jpg" },
+      { "image": "/images/profile/profile-4.webp" }
+    ],
+
+    "experience": [
+      {
+        "title": "B.Sc. in Computer Science Engineering",
+        "title_ar": "B.Sc. in Computer Science Engineering"
+      },
+      {
+        "title": "Software and AI developer",
+        "title_ar": "Software and AI developer",
+        "description": "Websites, apps and intelligent systems.",
+        "description_ar": "Developing websites, apps and intelligent systems."
+      },
+      {
+        "title": "Former fitness trainer",
+        "title_ar": "Former fitness trainer",
+        "description": "Coaching, nutrition and online training.",
+        "description_ar": "Coaching, nutrition and online training."
+      }
+    ],
+
+    "articles": [
+      {
+        "title": "Al Hadath Al Youm Channel Interview | Al Hadath Al Youm Interview",
+        "description": "Youssef Mohsen was hosted in a TV interview on Al Hadath Al Youm channel to talk about his experience in sports training and fitness. Watch the full episode on YouTube.",
+        "image": "/images/news/alhadath-today-2024.jpg",
+        "url": "https://youtu.be/NAs7m1aLfPU?is=RHdfGocbXD2f9oC3",
+        "label": "Al Hadath Al Youm · 2024"
+      },
+      {
+        "title": "Captain Youssef Mohsen Yehia in Extra News Newspaper",
+        "description": "In 2024, an article was published about Youssef Mohsen when he was 20 years old, covering his excellence in fitness, nutrition and online training.",
+        "image": "/images/news/extra-news-2024.jpg",
+        "url": "",
+        "label": "Extra News · 2024"
+      }
+    ],
+
+    "socials": [
+      {
+        "platform": "youtube",
+        "label": "YouTube",
+        "url": "https://youtube.com/@youssefmohsen816?si=nzQTAcP63IoQPLg5"
+      },
+      {
+        "platform": "facebook",
+        "label": "Facebook",
+        "url": "https://www.facebook.com/share/1Egea11DFj/"
+      },
+      {
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/yousef_mohsen.official?avpt=ZW41cmFnejFmbmZ2"
+      },
+      {
+        "platform": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/youssef-mohsen-615385249?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+      },
+      {
+        "platform": "github",
+        "label": "GitHub",
+        "url": "https://github.com/youssefmohsen908-design"
+      }
+    ],
+
+    "certificates": [
+      {
+        "title": "Google IT Support Professional Certificate",
+        "description_ar": "IT support, operating systems, networking and security.",
+        "description": "IT support, operating systems, networking and security.",
+        "image": "/images/cert-black.svg"
+      },
+      {
+        "title": "Google Data Analytics Professional Certificate",
+        "description_ar": "Cleaning, analyzing and visualizing data with SQL, R and Tableau.",
+        "description": "Cleaning, analyzing and visualizing data with SQL, R and Tableau.",
+        "image": "/images/cert-black.svg"
+      },
+      {
+        "title": "Google Digital Marketing & E-commerce Professional Certificate",
+        "description_ar": "Digital marketing and running online stores.",
+        "description": "Digital marketing and running online stores.",
+        "image": "/images/cert-black.svg"
+      },
+      {
+        "title": "Google Project Management Professional Certificate",
+        "description_ar": "Planning and running projects with Agile and Scrum.",
+        "description": "Planning and running projects with Agile and Scrum.",
+        "image": "/images/cert-black.svg"
+      },
+      {
+        "title": "Google UX Design Professional Certificate",
+        "description_ar": "User research, prototyping and user experience design.",
+        "description": "User research, prototyping and user experience design.",
+        "image": "/images/cert-black.svg"
+      },
+      {
+        "title": "SAS Advanced Programmer Professional Certificate",
+        "description_ar": "Advanced SAS programming, SQL and macros.",
+        "description": "Advanced SAS programming, SQL and macros.",
+        "image": "/images/cert-black.svg"
+      },
+      {
+        "title": "IBM Applied Data Science Specialization",
+        "description_ar": "Applied data science with Python and machine learning.",
+        "description": "Applied data science with Python and machine learning.",
+        "image": "/images/cert-black.svg"
+      }
+    ],
+
+    "projects": [
+      {
+        "title": "Nile Market",
+        "kind": "E-commerce",
+        "description_ar": "Online store and digital shopping experience.",
+        "description": "Online store and digital shopping experience.",
+        "images": [],
+        "no_order": false
+      },
+      {
+        "title": "VERO",
+        "kind": "Fashion Brand",
+        "description_ar": "Clothing website and brand.",
+        "description": "Clothing brand website.",
+        "images": [],
+        "no_order": false
+      },
+      {
+        "title": "Rich Café & Restaurant",
+        "kind": "Website",
+        "description_ar": "Restaurant website with menu and contact.",
+        "description": "Restaurant website with menu and contact.",
+        "images": [],
+        "no_order": false
+      },
+      {
+        "title": "Paris Makeup Artist",
+        "kind": "Personal Website",
+        "description_ar": "Personal page for a makeup artist.",
+        "description": "Personal page for a makeup artist.",
+        "images": [],
+        "no_order": false
+      },
+      {
+        "title": "AI Systems Control",
+        "kind": "Intelligent System",
+        "description_ar": "Smart system for management, operations, inventory, sales and analytics.",
+        "description": "Smart management of operations, inventory, sales and analytics.",
+        "images": [],
+        "no_order": false
+      },
+      {
+        "title": "AI Security",
+        "kind": "AI Security",
+        "description_ar": "Project in cybersecurity and AI.",
+        "description": "AI and cybersecurity project.",
+        "images": [],
+        "no_order": false
+      },
+      {
+        "title": "Study AI",
+        "kind": "Application",
+        "description_ar": "Educational assistant for explanations, quizzes, coding and study planning.",
+        "description": "Study assistant for explanations, quizzes, coding and planning.",
+        "images": [],
+        "no_order": true
+      },
+      {
+        "title": "AI Coach",
+        "kind": "Application",
+        "description_ar": "App for training, nutrition, progress tracking and food recognition.",
+        "description": "Training, nutrition, progress tracking and food recognition.",
+        "images": [],
+        "no_order": true
+      },
+      {
+        "title": "Egypt City",
+        "kind": "Game",
+        "description_ar": "Game inspired by Egypt.",
+        "description": "Game inspired by Egypt.",
+        "images": [],
+        "no_order": false
+      },
+      {
+        "title": "Dubai City",
+        "kind": "Game",
+        "description_ar": "Game inspired by Dubai.",
+        "description": "Game inspired by Dubai.",
+        "images": [],
+        "no_order": false
+      }
+    ]
+  }
+}
